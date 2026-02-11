@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="InternLaunch helps students find verified internships, build professional skills, and stand out to employers. Free resources, resume templates, and career guidance.">
+<meta name="keywords" content="internships, student internships, career resources, resume templates, job search, student careers">
+<meta name="author" content="InternLaunch">
+<meta property="og:title" content="InternLaunch - Launch Your Career Before You Graduate">
+<meta property="og:description" content="Find verified internships, build skills, and stand out with InternLaunch">
+<meta property="og:type" content="website">
+<title>InternLaunch - Find Student Internships & Career Resources</title>
+
+<style>
+:root {
+  --primary: #5f2eea;
+  --secondary: #4cc9f0;
+  --gradient: linear-gradient(135deg, #5f2eea, #4cc9f0);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background: #f8f9ff;
+  color: #333;
+  scroll-behavior: smooth;
+  line-height: 1.6;
+}
+
+header {
+  background: var(--gradient);
+  color: white;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+nav a {
+  color: white;
+  margin-left: 20px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: opacity 0.3s;
+}
+
+nav a:hover {
+  opacity: 0.8;
+}
+
+.hero {
+  text-align: center;
+  padding: 5rem 2rem;
+  background: var(--gradient);
+  color: white;
+}
+
+.hero h1 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.hero p {
+  margin: 1rem 0 2rem 0;
+  font-size: 1.2rem;
+}
+
+.btn {
+  padding: 12px 24px;
+  border: none;
+  background: white;
+  color: var(--primary);
+  margin: 10px;
+  cursor: pointer;
+  border-radius: 25px;
+  transition: all 0.3s ease;
+  font-weight: 600;
+  font-size: 1rem;
+}
+
+.btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.section {
+  padding: 4rem 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.section h2 {
+  text-align: center;
+  margin-bottom: 2rem;
+  font-size: 2rem;
+  color: var(--primary);
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+
+.card h3 {
+  color: var(--primary);
+  margin-bottom: 0.5rem;
+}
+
+input, select, textarea {
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  font-size: 1rem;
+}
+
+input:focus, select:focus, textarea:focus {
+  outline: none;
+  border-color: var(--primary);
+}
+
+textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+footer {
+  text-align: center;
+  padding: 2rem;
+  background: #111;
+  color: white;
+  margin-top: 2rem;
+}
+
+.feature-icon {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+/* Responsive */
+@media(max-width:768px){
+  .hero h1 { 
+    font-size: 1.8rem; 
+  }
+  
+  header {
+    flex-direction: column;
+    gap: 1rem;
+  }
+  
+  nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  
+  nav a {
+    margin: 0 10px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">🚀 InternLaunch</div>
+  <nav>
+    <a href="#internships">Internships</a>
+    <a href="#resources">Resources</a>
+    <a href="#challenges">Challenges</a>
+    <a href="#blog">Blog</a>
+    <a href="#" onclick="openAuth(); return false;">Login</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h1>Launch Your Career Before You Graduate</h1>
+  <p>Helping students find internships, build skills, and stand out.</p>
+  <button class="btn" onclick="scrollToSection('internships')">Find Internships</button>
+  <button class="btn" onclick="scrollToSection('profile')">Build Your Profile</button>
+</section>
+
+<section class="section">
+  <h2>Why Choose InternLaunch?</h2>
+  <div class="cards">
+    <div class="card">
+      <div class="feature-icon">✅</div>
+      <h3>Verified Internships</h3>
+      <p>All opportunities are vetted and verified for quality</p>
+    </div>
+    <div class="card">
+      <div class="feature-icon">📄</div>
+      <h3>Resume Templates</h3>
+      <p>Professional templates and email examples</p>
+    </div>
+    <div class="card">
+      <div class="feature-icon">🏆</div>
+      <h3>Skill Challenges</h3>
+      <p>Weekly challenges to build real-world skills</p>
+    </div>
+    <div class="card">
+      <div class="feature-icon">🌟</div>
+      <h3>Portfolio Profiles</h3>
+      <p>Showcase your work and skills to employers</p>
+    </div>
+  </div>
+</section>
+
+<section id="internships" class="section">
+  <h2>Internship Listings</h2>
+  <select id="filter" onchange="filterInternships()">
+    <option value="all">All Categories</option>
+    <option value="Marketing">Marketing</option>
+    <option value="Tech">Tech</option>
+    <option value="Design">Design</option>
+    <option value="Business">Business</option>
+    <option value="Remote">Remote</option>
+  </select>
+  <div class="cards" id="internshipList"></div>
+</section>
+
+<section id="resources" class="section">
+  <h2>Free Career Resources</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>📥 Resume Templates</h3>
+      <p>Download professional resume templates tailored for students</p>
+      <button class="btn">Download Now</button>
+    </div>
+    <div class="card">
+      <h3>✉️ Email Examples</h3>
+      <p>Cold email templates that get responses</p>
+      <button class="btn">View Examples</button>
+    </div>
+    <div class="card">
+      <h3>🎤 Interview Tips</h3>
+      <p>Comprehensive guides to ace your interviews</p>
+      <button class="btn">Read Articles</button>
+    </div>
+  </div>
+</section>
+
+<section id="challenges" class="section">
+  <h2>Weekly Skill Challenges</h2>
+  <p style="text-align:center; margin-bottom:2rem;">Complete challenges to build your portfolio and stand out</p>
+  <div class="cards">
+    <div class="card">
+      <h3>Marketing Challenge</h3>
+      <p>Write a compelling marketing caption for a product launch</p>
+      <button class="btn">Start Challenge</button>
+    </div>
+    <div class="card">
+      <h3>Design Challenge</h3>
+      <p>Design a simple landing page for a startup</p>
+      <button class="btn">Start Challenge</button>
+    </div>
+    <div class="card">
+      <h3>Communication Challenge</h3>
+      <p>Draft a professional networking email</p>
+      <button class="btn">Start Challenge</button>
+    </div>
+  </div>
+</section>
+
+<section id="profile" class="section">
+  <h2>Build Your Student Profile</h2>
+  <div style="max-width: 600px; margin: 0 auto;">
+    <input type="text" placeholder="Your Full Name" id="userName">
+    <input type="email" placeholder="Email Address" id="userEmail">
+    <input type="text" placeholder="Skills (e.g., Marketing, Python, Figma)" id="userSkills">
+    <textarea placeholder="Describe your projects and experience" id="userProjects"></textarea>
+    <input type="file" id="userResume" accept=".pdf,.doc,.docx">
+    <button class="btn" onclick="saveProfile()">Save Profile</button>
+  </div>
+</section>
+
+<section id="blog" class="section">
+  <h2>Career Insights Blog</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>How to Get an Internship with No Experience</h3>
+      <p>Proven strategies to land your first internship even without prior work experience</p>
+      <button class="btn">Read More</button>
+    </div>
+    <div class="card">
+      <h3>Top Skills Companies Look for in 2026</h3>
+      <p>The most in-demand skills employers are seeking this year</p>
+      <button class="btn">Read More</button>
+    </div>
+    <div class="card">
+      <h3>Networking Tips for Introverts</h3>
+      <p>How to build professional connections when you're not naturally outgoing</p>
+      <button class="btn">Read More</button>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 InternLaunch | Built for ambitious students 🚀</p>
+  <p style="margin-top: 1rem; font-size: 0.9rem;">
+    <a href="#" style="color: white; margin: 0 10px;">Privacy Policy</a> | 
+    <a href="#" style="color: white; margin: 0 10px;">Terms of Service</a> | 
+    <a href="#" style="color: white; margin: 0 10px;">Contact Us</a>
+  </p>
+</footer>
+
+<script>
+// Internship Data
+let internships = [
+  {company:"StartupX", role:"Marketing Intern", duration:"3 Months", category:"Marketing", location:"Remote"},
+  {company:"TechNova", role:"Frontend Developer Intern", duration:"6 Months", category:"Tech", location:"San Francisco, CA"},
+  {company:"DesignPro", role:"UI/UX Intern", duration:"4 Months", category:"Design", location:"New York, NY"},
+  {company:"BizCorp", role:"Business Analyst Intern", duration:"5 Months", category:"Business", location:"Chicago, IL"},
+  {company:"RemoteHub", role:"Content Writing Intern", duration:"2 Months", category:"Remote", location:"Remote"},
+  {company:"DataMinds", role:"Data Science Intern", duration:"6 Months", category:"Tech", location:"Remote"},
+  {company:"CreativeStudio", role:"Graphic Design Intern", duration:"3 Months", category:"Design", location:"Los Angeles, CA"},
+  {company:"GrowthCo", role:"Social Media Intern", duration:"4 Months", category:"Marketing", location:"Remote"},
+];
+
+// Display Internships
+function displayInternships(data){
+  const list = document.getElementById("internshipList");
+  if(data.length === 0){
+    list.innerHTML = "<p style='text-align:center; grid-column: 1/-1;'>No internships found in this category.</p>";
+    return;
+  }
+  list.innerHTML="";
+  data.forEach(intern=>{
+    list.innerHTML += `
+      <div class="card">
+        <h3>${intern.role}</h3>
+        <p><strong>${intern.company}</strong></p>
+        <p>📍 ${intern.location}</p>
+        <p>⏱️ Duration: ${intern.duration}</p>
+        <button class="btn" onclick="applyInternship('${intern.company}', '${intern.role}')">Apply Now</button>
+      </div>
+    `;
+  });
+}
+displayInternships(internships);
+
+// Filter Function
+function filterInternships(){
+  const filter = document.getElementById("filter").value;
+  if(filter==="all"){
+    displayInternships(internships);
+  } else {
+    displayInternships(internships.filter(i=>i.category===filter));
+  }
+}
+
+// Apply to Internship
+function applyInternship(company, role){
+  alert(`Great choice! You're applying for ${role} at ${company}. In a real application, this would redirect you to the application form.`);
+}
+
+// Smooth Scroll
+function scrollToSection(id){
+  document.getElementById(id).scrollIntoView({behavior:"smooth"});
+}
+
+// Simple Login System
+function openAuth(){
+  let name = prompt("Enter your name to login/signup:");
+  if(name){
+    alert("Welcome to InternLaunch, " + name + "! 🎉");
+  }
+}
+
+// Save Profile
+function saveProfile(){
+  const name = document.getElementById("userName").value;
+  const email = document.getElementById("userEmail").value;
+  const skills = document.getElementById("userSkills").value;
+  const projects = document.getElementById("userProjects").value;
+  
+  if(!name || !email){
+    alert("Please fill in at least your name and email!");
+    return;
+  }
+  
+  alert(`Profile saved successfully for ${name}! 🎉\n\nIn a real application, this data would be stored in a database.`);
+}
+
+// Admin Add Internship (for future expansion)
+function addInternship(company, role, duration, category, location){
+  internships.push({company, role, duration, category, location});
+  displayInternships(internships);
+}
+</script>
+
+</body>
+</html>
